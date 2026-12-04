@@ -6,6 +6,10 @@
 ;; - Setting up basic frame parameters
 ;; - Optimizing startup performance
 
+;; Debug config files
+(if (getenv "DEBUG")
+    (setq init-file-debug t))
+
 ;; Variables
 (setopt debug-on-error (and (not noninteractive)
                             init-file-debug)
@@ -13,10 +17,6 @@
         native-comp-async-report-warnings-errors 'silent
         ;; smooth frame rezising..
         frame-resize-pixelwise t)
-
-;; Debug config files
-(if (getenv "DEBUG")
-    (setq init-file-debug t))
 
 ;; Kill scratch Buffer
 (if (get-buffer "*scratch*")

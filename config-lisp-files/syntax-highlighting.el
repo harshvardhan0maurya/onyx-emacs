@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package hl-line
   :ensure nil
   :config (global-hl-line-mode t)

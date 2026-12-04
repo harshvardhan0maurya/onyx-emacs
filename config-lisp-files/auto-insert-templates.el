@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; Enable Auto-insert mode for File Templates
 (use-package autoinsert
   :ensure nil
@@ -6,7 +7,7 @@
   (auto-insert 'other)
   (auto-insert-query nil)
   (auto-insert-directory (concat user-emacs-directory "templates/"))
-  :custom
+  :config
   ;; Add org file template
   (add-to-list 'auto-insert-alist
                '(("\\.org$" . "Org mode file")

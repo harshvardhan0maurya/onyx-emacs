@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (global-completion-preview-mode t)
 
 (use-package orderless
@@ -37,6 +38,7 @@
 ;; auto close block comments in c derived modes
 (use-package elec-pair
   :ensure nil
+  :demand t
   :custom
   (electric-pair-open-newline-between-pairs t)
   :hook

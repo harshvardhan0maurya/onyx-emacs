@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package form-feed-st
   :diminish
   :hook
@@ -53,8 +54,6 @@
   :custom
   (olivetti-style 'fancy)
   (olivetti-body-width 100))
-
-(use-package nerd-icons :demand t)
 
 (use-package nerd-icons-completion :demand t
   :hook

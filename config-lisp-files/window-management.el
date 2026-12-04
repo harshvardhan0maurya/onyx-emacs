@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package eldoc-box
   :diminish
   :custom-face

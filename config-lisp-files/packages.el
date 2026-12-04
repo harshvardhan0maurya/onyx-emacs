@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package package
   :ensure nil
   :custom
@@ -5,8 +6,6 @@
   (use-package-always-ensure t) ; Auto-download package if not exists
   (use-package-enable-imenu-support t) ; Let imenu finds use-package definitions
   :config
-  (setopt package-check-signature nil)
-
   (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
   (advice-add 'package--save-selected-packages :override #'my-package--save-selected-packages)
   :preface
@@ -18,3 +17,6 @@
         (setopt package-selected-packages value))
     (unless after-init-time
       (add-hook 'after-init-hook #'my-package--save-selected-packages))))
+
+;; Icons are used by later modules, so install them first.
+(use-package nerd-icons :demand t)

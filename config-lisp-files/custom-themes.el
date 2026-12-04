@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package solaire-mode
   :config
   (solaire-global-mode t))

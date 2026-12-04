@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (setopt ispell-program-name "hunspell")
 
 (use-package flyspell

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;;; ORG MODERN
 
 (use-package org

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; ╭─────────────────────────────────────────────────────────────────────────────────╮
 ;; │             C    means (press and hold) the 'Control' key                       │
 ;; │             M    means the Meta key (the 'Alt' key, on most keyboards)          │

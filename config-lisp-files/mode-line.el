@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (use-package hide-mode-line
   :config (global-hide-mode-line-mode t))
 

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (setopt menu-bar-close-window t)
 
 (setq-local my/menu-menu--get-major-modes nil)

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; Define which file manager use
 ;; (e.g 'treemacs' or 'dirvish-side').
 (defalias 'my/explorer-open 'dirvish-side)
@@ -23,12 +24,11 @@
        (if (and (dirvish-side--session-visible-p) (derived-mode-p 'dashboard-mode))
            (delete-window (dirvish-side--session-visible-p)))))
   (dired-mode . auto-revert-mode)
-  (dirvish-find-entry
-   . (lambda (&rest _)
-       (interactive)
-       (dired-omit-mode)
-       (setq-local truncate-lines t
-                   mouse-1-click-follows-link 'double)))
+  ;; Not `dirvish-find-entry-hook': a non-nil return there cancels the visit.
+  (dired-mode . (lambda ()
+                  (setq-local truncate-lines t
+                              mouse-1-click-follows-link 'double)))
+  (dirvish-setup . dired-omit-mode)
   :custom
   (dirvish-side-follow-mode t)
   (dirvish-side-width 31)
